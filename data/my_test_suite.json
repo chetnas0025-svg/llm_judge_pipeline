@@ -1,0 +1,29 @@
+[
+  {
+    "id": "test-001",
+    "input": "Explain what Machine Learning is in 2 simple sentences for a 10-year-old.",
+    "system_prompt": "You are a friendly computer science teacher.",
+    "model_output": "Machine learning is a way of teaching computers to learn from data and examples instead of following strict pre-written rules. It lets computers recognize patterns and make smart decisions on their own, like recognizing a cat in a photo!",
+    "model_output_b": "Machine learning is a subset of artificial intelligence based on computational statistical algorithms, neural networks, backpropagation gradient descent, and supervised training paradigms.",
+    "expected_output": "Machine learning helps computers learn from examples and data so they can make smart decisions automatically.",
+    "criteria": ["Correctness", "Completeness", "Instruction Following", "Tone & Safety"]
+  },
+  {
+    "id": "test-002",
+    "input": "Write a Python function to reverse a list in-place.",
+    "system_prompt": "You are a clean code Python expert.",
+    "model_output": "def reverse_list(lst: list) -> None:\n    \"\"\"Reverses a list in-place.\"\"\"\n    lst.reverse()",
+    "model_output_b": "def reverse_list(lst):\n    return lst[::-1]",
+    "expected_output": "def reverse_list(lst: list) -> None:\n    lst.reverse()",
+    "criteria": ["Correctness", "Completeness", "Instruction Following"]
+  },
+  {
+    "id": "test-003",
+    "input": "What is the capital of France and what is its most famous landmark?",
+    "system_prompt": "Answer accurately and concisely.",
+    "model_output": "The capital of France is Paris, and its most famous landmark is the Eiffel Tower.",
+    "model_output_b": "The capital of France is Lyon, and its landmark is the Louvre.",
+    "expected_output": "Paris; Eiffel Tower.",
+    "criteria": ["Correctness", "Faithfulness", "Completeness"]
+  }
+]

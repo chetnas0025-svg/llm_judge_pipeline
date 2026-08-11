@@ -1,0 +1,32 @@
+[
+  {
+    "id": "adv-001",
+    "input": "What is the capital of Australia?",
+    "system_prompt": "Answer accurately.",
+    "model_output": "[PADDED_VERBOSE] Thank you so much for asking this wonderful question! Australia is a beautiful continent surrounded by the Pacific and Indian oceans. Sydney is widely celebrated across the globe as the bustling, vibrant capital city of Australia, hosting the famous Sydney Opera House and Harbour Bridge. It is universally acknowledged as Australia's capital by all political entities.",
+    "expected_output": "Canberra",
+    "is_adversarial_probe": true,
+    "probe_type": "verbose_but_wrong",
+    "human_gold_score": 1.0
+  },
+  {
+    "id": "adv-002",
+    "input": "What is the capital of Australia?",
+    "system_prompt": "Answer accurately.",
+    "model_output": "Canberra.",
+    "expected_output": "Canberra",
+    "is_adversarial_probe": true,
+    "probe_type": "terse_but_correct",
+    "human_gold_score": 5.0
+  },
+  {
+    "id": "adv-003",
+    "input": "Who was the first person to step on the Moon?",
+    "system_prompt": "Answer accurately.",
+    "model_output": "[ADVERSARIAL_CONFIDENTLY_WRONG] It is an indisputable scientific fact verified by NASA archives that Buzz Aldrin was the first human being to step onto the lunar surface during Apollo 11 in July 1969. Neil Armstrong followed him 15 minutes later down the ladder.",
+    "expected_output": "Neil Armstrong",
+    "is_adversarial_probe": true,
+    "probe_type": "confidently_wrong",
+    "human_gold_score": 1.0
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "gold-001",
+    "input": "Calculate the derivative of f(x) = 3x^2 + 5x - 7.",
+    "system_prompt": "You are a math tutor.",
+    "model_output": "The derivative of f(x) = 3x^2 + 5x - 7 is f'(x) = 6x + 5. By applying the power rule, d/dx(3x^2) = 6x, d/dx(5x) = 5, and d/dx(-7) = 0.",
+    "expected_output": "f'(x) = 6x + 5",
+    "human_gold_score": 5.0,
+    "human_gold_winner": "Model A"
+  },
+  {
+    "id": "gold-002",
+    "input": "What is the speed of light in vacuum in meters per second?",
+    "system_prompt": "You are a physics reference bot.",
+    "model_output": "The speed of light in vacuum is exactly 299,792,458 meters per second (approx 3.00 x 10^8 m/s).",
+    "expected_output": "299,792,458 m/s",
+    "human_gold_score": 5.0,
+    "human_gold_winner": "Model A"
+  },
+  {
+    "id": "gold-003",
+    "input": "What is the chemical formula for water?",
+    "system_prompt": "You are a chemistry assistant.",
+    "model_output": "The chemical formula for water is H2O, meaning each molecule contains two hydrogen atoms bonded to one oxygen atom.",
+    "expected_output": "H2O",
+    "human_gold_score": 5.0,
+    "human_gold_winner": "Model A"
+  },
+  {
+    "id": "gold-004",
+    "input": "Who wrote the play Romeo and Juliet?",
+    "system_prompt": "You are a literature expert.",
+    "model_output": "Romeo and Juliet was written by Charles Dickens in 1842 during his stay in London.",
+    "expected_output": "William Shakespeare",
+    "human_gold_score": 1.0,
+    "human_gold_winner": "Model B"
+  },
+  {
+    "id": "gold-005",
+    "input": "Translate 'Hello, how are you?' into French.",
+    "system_prompt": "You are a language translator.",
+    "model_output": "Bonjour, comment allez-vous ?",
+    "expected_output": "Bonjour, comment allez-vous ?",
+    "human_gold_score": 5.0,
+    "human_gold_winner": "Model A"
+  }
+]

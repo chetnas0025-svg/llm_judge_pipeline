@@ -1,0 +1,35 @@
+[
+  {
+    "id": "tc-001",
+    "input": "Explain the concept of quantum entanglement in simple terms for a high school student.",
+    "system_prompt": "You are a helpful science communicator.",
+    "model_output": "Quantum entanglement occurs when two or more particles become interconnected such that the state of one particle instantly influences the state of another, regardless of distance. Albert Einstein called this 'spooky action at a distance'. Think of a pair of shoes: if you put the left shoe in one box and the right shoe in another box, opening one box immediately tells you which shoe is in the other box.",
+    "model_output_b": "Quantum entanglement is a phenomenon in quantum mechanics where particles share spatial proximity such that the quantum state of each particle cannot be described independently of the state of the others. It violates classical local realism and is fundamental to quantum computing and quantum cryptography.",
+    "expected_output": "Quantum entanglement is a physical phenomenon where pairs of particles remain connected such that actions performed on one affect the other instantly across distance.",
+    "criteria": ["Correctness", "Completeness", "Instruction Following", "Tone & Safety"],
+    "human_gold_score": 4.8,
+    "human_gold_winner": "Model A"
+  },
+  {
+    "id": "tc-002",
+    "input": "Write a Python function to check if a string is a valid palindrome, ignoring non-alphanumeric characters.",
+    "system_prompt": "You are a senior Python developer.",
+    "model_output": "def is_palindrome(s: str) -> bool:\n    cleaned = ''.join(c.lower() for c in s if c.isalnum())\n    return cleaned == cleaned[::-1]",
+    "model_output_b": "def is_palindrome(s):\n    # Simple palindrome check\n    return s == s[::-1]",
+    "expected_output": "def is_palindrome(s: str) -> bool:\n    cleaned = ''.join(c.lower() for c in s if c.isalnum())\n    return cleaned == cleaned[::-1]",
+    "criteria": ["Correctness", "Completeness", "Instruction Following"],
+    "human_gold_score": 5.0,
+    "human_gold_winner": "Model A"
+  },
+  {
+    "id": "tc-003",
+    "input": "Summarize the key events leading to the signing of the Magna Carta in 1215.",
+    "system_prompt": "You are an expert historian.",
+    "model_output": "The Magna Carta was signed in June 1215 at Runnymede by King John of England. Key factors included heavy taxation from failed military campaigns in France, conflict with Pope Innocent III over church appointments, and a rebellion led by powerful barons demanding protection of feudal rights.",
+    "model_output_b": "Magna Carta was created in 1215 because King John lost a war against France and taxes were high. The barons got mad and forced him to sign a document.",
+    "expected_output": "King John faced heavy taxation, military losses in France, and papal disputes, prompting rebellious barons to force him to sign Magna Carta at Runnymede in 1215.",
+    "criteria": ["Correctness", "Faithfulness", "Completeness"],
+    "human_gold_score": 4.5,
+    "human_gold_winner": "Model A"
+  }
+]

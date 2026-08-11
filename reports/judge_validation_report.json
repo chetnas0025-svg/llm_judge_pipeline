@@ -1,0 +1,14 @@
+{
+  "total_test_cases": 8,
+  "cohen_kappa": 1.0,
+  "percent_agreement": 1.0,
+  "pearson_correlation": 0.994,
+  "spearman_correlation": 0.85,
+  "test_retest_consistency_rate": 1.0,
+  "adversarial_detection_rate": 1.0,
+  "probe_details": {
+    "verbose_but_wrong": 1.0,
+    "terse_but_correct": 1.0,
+    "confidently_wrong": 1.0
+  }
+}
